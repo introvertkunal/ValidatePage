@@ -1,0 +1,78 @@
+.mapper-container {
+  padding: 24px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.mapper-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.mapper-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.mapper-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.mapper-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.mapper-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.mapper-field label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.mapper-field input,
+.mapper-field select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.mapper-field input[readonly] {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.export {
+    display: flex;
+    margin-left: auto;
+    padding: 10px 20px;
+    border-radius: 10px; 
+    border: transparent;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(14, 224, 14);
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.import {
+    padding: 7px 20px;
+    border-radius: 10px; 
+    border: transparent;
+    color: white;
+    font-weight: bold;
+    background-color: red;
+    cursor: pointer;
+    font-size: 14px;
+}

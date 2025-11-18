@@ -1,0 +1,109 @@
+[
+    {
+        "loopName": "Loop1",
+        "tagName": "Tag1",
+        "typeName": "Type1",
+        "subTypeName": "SubType1",
+        "templateList": [
+           {
+            "templateName":"template1.1",
+            "InstanceList": [
+                "Instance1.1.1", "Instance1.1.2", "Instance1.1.3"
+            ]
+           },
+           {
+            "templateName":"template1.2",
+            "InstanceList": [
+                "Instance1.2.1", "Instance1.2.2"
+            ]
+           },
+           {
+            "templateName":"template1.3",
+            "InstanceList": [
+                "Instance1.3.1"
+            ]
+           }
+        ]
+    },
+
+     {
+        "loopName": "Loop2",
+        "tagName": "Tag2",
+        "typeName": "Type2",
+        "subTypeName": "SubType2",
+         "templateList": [
+           {
+            "templateName":"template2.1",
+            "InstanceList": [
+                "Instance2.1.1"
+            ]
+           },
+           {
+            "templateName":"template2.2",
+            "InstanceList": [
+                "Instance2.2.1", "Instance2.2.2"
+            ]
+           },
+           {
+            "templateName":"template2.3",
+            "InstanceList": [
+                "Instance2.3.1", "Instance2.3.2", "instance2.3.3"
+            ]
+           }
+        ]
+    },
+
+     {
+        "loopName": "Loop3",
+        "tagName": "Tag3",
+        "typeName": "Type3",
+        "subTypeName": "SubType3",
+         "templateList": [
+           {
+            "templateName":"template3.1",
+            "InstanceList": [
+                "Instance3.1.1", "Instance3.1.2", "Instance3.1.3"
+            ]
+           },
+           {
+            "templateName":"template3.2",
+            "InstanceList": [
+                "Instance3.2.1", "Instance3.2.2", "Instance3.2.3"
+            ]
+           },
+           {
+            "templateName":"template3.3",
+            "InstanceList": [
+                "Instance3.3.1","Instance3.3.2", "Instance3.3.3", "Instance3.3.4"
+            ]
+           }
+        ]
+    },
+
+    {
+        "loopName": "Loop4",
+        "tagName": "Tag4",
+        "typeName": "Type4",
+        "subTypeName": "SubType4",
+         "templateList": [
+           {
+            "templateName":"template4.1",
+            "InstanceList": [
+                "Instance4.1.1", "Instance4.1.2", "Instance4.1.3"
+            ]
+           },
+           {
+            "templateName":"template4.2",
+            "InstanceList": [
+                "Instance4.2.1", "Instance4.2.2", "Instance4.2.3"
+            ]
+           },
+           {
+            "templateName":"template4.3",
+            "InstanceList": [
+                "Instance4.3.1","Instance4.3.2", "Instance4.3.3", "Instance4.3.4"
+            ]
+           }
+        ]
+    }
+]

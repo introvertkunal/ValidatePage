@@ -1,0 +1,19 @@
+.para-wrap {
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal-field-1 input 
+{
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  padding: 4px;
+  font-size: 13px;
+}
+
+.modal-field-1 label {
+  font-size: 14px;
+  margin-bottom: 4px;
+  font-weight: bold;
+  display: flex;
+}

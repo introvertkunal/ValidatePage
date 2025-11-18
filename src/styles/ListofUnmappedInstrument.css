@@ -1,0 +1,43 @@
+.list-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.036);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.list-container {
+  background: #fff;
+  width: 370px;
+  border-radius: 5px;
+  padding: 10px 15px;
+  position: relative;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.unmapped-instrument-header {
+    display: flex;
+    color: red;
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 2px solid whitesmoke;
+
+}
+
+.unmapped-cancel {
+    margin-left: auto;
+    border: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.unmapped-instrument-item {
+    background-color: whitesmoke;
+    margin-top: 5px;
+    border-radius: 4px;
+    padding: 5px;
+    cursor: pointer;
+}
+

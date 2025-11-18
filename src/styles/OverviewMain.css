@@ -1,0 +1,60 @@
+.overview-main {
+    text-align: center;
+    margin-top: 10%;
+    font-size: 20px;
+}
+
+.success-text {
+    color: rgb(8, 166, 8);
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.info-text {
+    color: black;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.checklist {
+    list-style: none;
+    padding: 0;
+    display: inline-block;
+    text-align: left;
+}
+
+.checklist li {
+    position: relative;
+    font-size: 12px;
+    color: black;
+    margin-bottom: 10px;
+    padding-left: 15px;
+    font-weight: bold;
+}
+
+.checklist li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: rgb(8, 166, 8);
+    font-weight: bold;
+}
+
+.percentage {
+    text-align: center;
+}
+
+.progress {
+    background-color: whitesmoke;
+    height: 1vh;
+    margin-left: 30%;
+    margin-right: 30%;
+    border-radius: 4px;
+}
+
+.progress-bar {
+    background-color: green;
+    height: 1vh;
+    border-radius: 4px;
+}

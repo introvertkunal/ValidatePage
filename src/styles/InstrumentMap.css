@@ -1,0 +1,20 @@
+.unmapped-container {
+    text-align: center;
+    margin-top: 2%;
+
+}
+
+.map-to-new-equip-btn {
+   border-radius: 3px;
+   background-color: rgb(8, 166, 8);
+   border: hidden;
+   font-size: 12px;
+   padding: 4px 10px;
+   color: white;
+   cursor: pointer;
+}
+
+.map-to-existing-equip-btn {
+    margin-left: 10px;
+    cursor: pointer;
+}

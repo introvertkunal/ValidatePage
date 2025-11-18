@@ -1,0 +1,344 @@
+[
+  {
+    "id": 5,
+    "name": "Cartoning Area 1",
+    "type": "Area",
+    "children": [
+      {
+        "id": 5,
+        "name": "Packaging Unit 1",
+        "type": "Unit",
+        "children": [
+          {
+            "id": 13,
+            "name": "CH-0006",
+            "type": "Equipment",
+            "status": "Mapped",
+            "equipmentType": "Cartoner Machine",
+            "children": [
+              {
+                "id": 40,
+                "name": "100-ZS-0115A",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "100-ZS-0115A",
+                  "instrumentType": "Speed Switch High",
+                  "ioType": "Input",
+                  "dataType": "Boolean",
+                  "parent": "CH-0006"
+                }
+              },
+              {
+                "id": 41,
+                "name": "100-ZS-0115B",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "100-ZS-0115B",
+                  "instrumentType": "Speed Switch Low",
+                  "ioType": "Output",
+                  "dataType": "Real",
+                  "parent": "CH-0006"
+                }
+              },
+              {
+                "id": 42,
+                "name": "100-LSH-0116",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "100-LSH-0116",
+                  "instrumentType": "Level Switch High",
+                  "ioType": "Input",
+                  "dataType": "Boolean",
+                  "parent": "CH-0006"
+                }
+              },
+              {
+                "id": 43,
+                "name": "100-HSS-0114",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "100-HSS-0114",
+                  "instrumentType": "Humidity Sensor",
+                  "ioType": "Analog Input",
+                  "dataType": "Float",
+                  "parent": "CH-0006"
+                }
+              }
+            ]
+          },
+          {
+            "id": 14,
+            "name": "CV-0005A",
+            "type": "Equipment",
+            "status": "Mapped",
+            "equipmentType": "Conveyor Belt",
+            "children": [
+              {
+                "id": 44,
+                "name": "101-ZS-0115A",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "101-ZS-0115A",
+                  "instrumentType": "Speed Switch High",
+                  "ioType": "Input",
+                  "dataType": "Boolean",
+                  "parent": "CV-0005A"
+                }
+              },
+              {
+                "id": 45,
+                "name": "102-ZS-0115B",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "102-ZS-0115B",
+                  "instrumentType": "Speed Switch Low",
+                  "ioType": "Output",
+                  "dataType": "Real",
+                  "parent": "CV-0005A"
+                }
+              },
+              {
+                "id": 46,
+                "name": "103-LSH-0116",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "103-LSH-0116",
+                  "instrumentType": "Level Switch High",
+                  "ioType": "Input",
+                  "dataType": "Boolean",
+                  "parent": "CV-0005A"
+                }
+              },
+              {
+                "id": 47,
+                "name": "104-HSS-0114",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "104-HSS-0114",
+                  "instrumentType": "Humidity Sensor",
+                  "ioType": "Analog Input",
+                  "dataType": "Float",
+                  "parent": "CV-0005A"
+                }
+              }
+            ]
+          },
+          {
+            "id": 15,
+            "name": "MS-0002",
+            "type": "Equipment",
+            "status": "Unmapped",
+            "equipmentType": "Magnetic Separator",
+            "children": [
+              {
+                "id": 48,
+                "name": "105-ZS-0115A",
+                "type": "Instrument",
+                "status": "Unmapped",
+                "parameters": {
+                  "instrumentName": "105-ZS-0115A",
+                  "instrumentType": "Motor Speed Sensor",
+                  "ioType": "",
+                  "dataType": "",
+                  "parent": ""
+                }
+              },
+              {
+                "id": 49,
+                "name": "106-ZS-0115B",
+                "type": "Instrument",
+                "status": "Unmapped",
+                "parameters": {
+                  "instrumentName": "106-ZS-0115B",
+                  "instrumentType": "Motor Speed Alarm",
+                  "ioType": "",
+                  "dataType": "",
+                  "parent": ""
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Cartoning Area 2",
+    "type": "Area",
+    "children": [
+      {
+        "id": 6,
+        "name": "Packaging Unit 2",
+        "type": "Unit",
+        "children": [
+          {
+            "id": 16,
+            "name": "CH-0007",
+            "type": "Equipment",
+            "status": "Mapped",
+            "equipmentType": "Cartoner Machine",
+            "children": [
+              {
+                "id": 50,
+                "name": "200-ZS-0115A",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "200-ZS-0115A",
+                  "instrumentType": "Speed Switch High",
+                  "ioType": "Input",
+                  "dataType": "Boolean",
+                  "parent": "CH-0007"
+                }
+              },
+              {
+                "id": 51,
+                "name": "200-ZS-0115B",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "200-ZS-0115B",
+                  "instrumentType": "Speed Switch Low",
+                  "ioType": "Output",
+                  "dataType": "Real",
+                  "parent": "CH-0007"
+                }
+              },
+              {
+                "id": 52,
+                "name": "200-LSH-0116",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "200-LSH-0116",
+                  "instrumentType": "Level Switch High",
+                  "ioType": "Input",
+                  "dataType": "Boolean",
+                  "parent": "CH-0007"
+                }
+              },
+              {
+                "id": 53,
+                "name": "200-HSS-0114",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "200-HSS-0114",
+                  "instrumentType": "Humidity Sensor",
+                  "ioType": "Analog Input",
+                  "dataType": "Float",
+                  "parent": "CH-0007"
+                }
+              }
+            ]
+          },
+          {
+            "id": 17,
+            "name": "CV-0006A",
+            "type": "Equipment",
+            "status": "Mapped",
+            "equipmentType": "Conveyor Belt",
+            "children": [
+              {
+                "id": 54,
+                "name": "201-ZS-0115A",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "201-ZS-0115A",
+                  "instrumentType": "Speed Switch High",
+                  "ioType": "Input",
+                  "dataType": "Boolean",
+                  "parent": "CV-0006A"
+                }
+              },
+              {
+                "id": 55,
+                "name": "202-ZS-0115B",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "202-ZS-0115B",
+                  "instrumentType": "Speed Switch Low",
+                  "ioType": "Output",
+                  "dataType": "Real",
+                  "parent": "CV-0006A"
+                }
+              },
+              {
+                "id": 56,
+                "name": "203-LSH-0116",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "203-LSH-0116",
+                  "instrumentType": "Level Switch High",
+                  "ioType": "Input",
+                  "dataType": "Boolean",
+                  "parent": "CV-0006A"
+                }
+              },
+              {
+                "id": 57,
+                "name": "204-HSS-0114",
+                "type": "Instrument",
+                "status": "Mapped",
+                "parameters": {
+                  "instrumentName": "204-HSS-0114",
+                  "instrumentType": "Humidity Sensor",
+                  "ioType": "Analog Input",
+                  "dataType": "Float",
+                  "parent": "CV-0006A"
+                }
+              }
+            ]
+          },
+          {
+            "id": 18,
+            "name": "MS-0003",
+            "type": "Equipment",
+            "status": "Unmapped",
+            "equipmentType": "Magnetic Separator",
+            "children": [
+              {
+                "id": 58,
+                "name": "205-ZS-0115A",
+                "type": "Instrument",
+                "status": "Unmapped",
+                "parameters": {
+                  "instrumentName": "205-ZS-0115A",
+                  "instrumentType": "Motor Speed Sensor",
+                  "ioType": "",
+                  "dataType": "",
+                  "parent": ""
+                }
+              },
+              {
+                "id": 59,
+                "name": "206-ZS-0115B",
+                "type": "Instrument",
+                "status": "Unmapped",
+                "parameters": {
+                  "instrumentName": "206-ZS-0115B",
+                  "instrumentType": "Motor Speed Alarm",
+                  "ioType": "",
+                  "dataType": "",
+                  "parent": ""
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

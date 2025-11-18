@@ -1,0 +1,93 @@
+.hierarchy-header {
+    display:flex;
+    align-items: center;
+    gap: 9px;
+    background-color: white;
+    border-top-right-radius: 10px;
+}
+
+h4 {
+    margin-left: 10px;
+}
+
+.validate { 
+  margin-left: auto;
+  padding: 5px 15px;
+  border:  transparent;
+  border-radius: 5px;
+  background-color: rgb(8, 166, 8);
+  color: white;
+  cursor: pointer;
+}
+
+.add-buttons {
+    margin-left:auto;
+    background-color: rgb(8, 166, 8);
+    border-radius: 4px;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.expand-button {
+    margin-right: 10px;
+}
+
+.search-button, .filter-button, .expand-button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.search-button img {
+    width: 18px;
+    height: 18px;
+    rotate: 270deg;
+}
+
+.filter-button img {
+    width: 18px;
+    height: 18px;
+}
+
+.expand-button img {
+    width: 18px;
+    height: 18px;
+    rotate: 90deg;
+}
+
+@media (max-width: 768px) {
+  .hierarchy-header {
+    flex-wrap: wrap; 
+    gap: 6px;
+    padding: 8px;
+  }
+
+  h4 {
+    margin-left: 5px;
+    font-size: 14px;
+  }
+
+  .add-buttons {
+    font-size: 16px;
+    padding: 4px 6px;
+  }
+
+  .search-button,
+  .filter-button,
+  .expand-button {
+    font-size: 18px;
+    padding: 3px;
+  }
+
+  .search-button img,
+  .filter-button img,
+  .expand-button img {
+    width: 16px;
+    height: 16px;
+  }
+}

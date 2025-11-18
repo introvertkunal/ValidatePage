@@ -1,0 +1,23 @@
+.delete-title {
+    font-size: medium;
+    padding: 8px;
+    font-weight: bold;
+}
+
+.delete-btn {
+    margin-left: auto;
+    padding: 4px 10px;
+    background-color: rgba(255, 0, 0, 0.847);
+    color: white;
+    border: transparent;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    border: transparent;
+    border-radius: 4px;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+

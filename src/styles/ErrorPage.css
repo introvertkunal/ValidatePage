@@ -1,0 +1,36 @@
+#root {
+    background-color: antiquewhite;
+}
+
+.error-404 {
+    display: flex;
+    justify-content: center;
+    font-size: 70vh;
+    font-weight: 900;
+    background-image: url('../assets/naruto.jpg');
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.error-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.back-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.back-home {
+    border: 2px solid black;
+    padding:  20px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}

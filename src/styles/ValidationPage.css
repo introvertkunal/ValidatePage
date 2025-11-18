@@ -1,0 +1,60 @@
+.main-validate-wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.validate { 
+  margin-top: 20px;
+  margin-left: auto;
+  margin-right: 30px;
+  padding: 5px 15px;
+  border:  transparent;
+  border-radius: 5px;
+  background-color: rgb(8, 166, 8);
+  color: white;
+  cursor: pointer;
+}
+
+.response-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: white;
+    height: 90vh;
+    width: 90%;
+    margin-top: 10px;
+}
+
+.test-header {
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: 4vh;
+    border-bottom: 1px solid black;
+    height: 5vh;
+    width: 95%;
+}
+
+.test-list {
+    background-color: rgba(144, 238, 144, 0.182);
+    margin-top: 20px;
+    width: 93.6%;
+    margin-left: 30px;
+    padding: 10px;
+    border: 2px solid lightgreen;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.api-method {
+    background-color: lightgreen;
+    padding:  5px 15px;
+    border-radius: 5px
+}
+
+.api-endpoint {
+    margin-left: 10px;
+}
+
